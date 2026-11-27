@@ -12,8 +12,9 @@ I build mobile apps, practical student tools, and experimental products, using A
 
 - 📚 **[WIT Library](https://wit-library.wangzehan.cn)** — A Flutter library companion for seat reservations, catalog search, a VR tour, and AI-powered Q&A.
 - 🎵 **[BiliPod](https://bilipod.com)** — A Codex-built, cross-platform experiment for enjoying Bilibili videos as a music-focused listening experience.
-- 🧰 **[CityU Toolbox](https://cityu-toolbox.wangzehan.com)** — A growing collection of useful tools for City University of Hong Kong students.
-- 🚘 **[VW Clock](https://github.com/WZehan/vw-clock)** — Three digital clock faces inspired by Volkswagen infotainment displays.
+- 🧭 **[CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)** — Explore the CityU campus through interactive panoramas, place search, and route planning.
+- 🎛️ **[Sound Visualizer](https://github.com/WZehan/Sound-Visualizer)** — An audio visualizer for Android car head units, with support for Android 5.1.
+- 🛂 **[CrossLog](https://crosslog.wangzehan.com)** — A cross-border commute journal for crossings, travel expenses, and everyday memories. [Download on the App Store](https://apps.apple.com/cn/app/id6815656554).
 
 ## Current Projects
 
@@ -24,6 +25,7 @@ I build mobile apps, practical student tools, and experimental products, using A
 
 ### CityU Student Tools
 
+- 🧭 **[CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)** — A campus navigation experience with interactive panoramas, Chinese and English place search, and route planning.
 - 🧰 **[CityU Toolbox](https://cityu-toolbox.wangzehan.com)** — A practical toolbox created for CityU students.
 - 🗓️ **[AIFS Schedule](https://aifs-schedule.wangzehan.com)** — An interactive, track-based course schedule for CityU's AIFS programme.
 
@@ -35,6 +37,10 @@ I build mobile apps, practical student tools, and experimental products, using A
 ### 3D & Web Experiments
 
 - ✨ **[3DGS Gallery](https://3dgs-gallery.wangzehan.com)** — A browser-based gallery for my uploaded 3D Gaussian Splatting scenes. The PLY assets are generated with Apple's open-source SHARP model and presented online with SuperSplat.
+
+### Other Products
+
+- 🛂 **[CrossLog](https://crosslog.wangzehan.com)** — A cross-border commute journal for Hong Kong–Shenzhen and Macau–Zhuhai travel. Record border crossings, transport expenses, and daily notes, and review days abroad and overnight stays. [Product page](https://crosslog.wangzehan.com) · [Download on the App Store](https://apps.apple.com/cn/app/id6815656554).
 
 ### Earlier Work
 

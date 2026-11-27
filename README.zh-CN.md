@@ -12,8 +12,9 @@
 
 - 📚 **[WIT 图书馆](https://wit-library.wangzehan.cn)** — 集座位预约、图书检索、VR 游馆和 AI 问答于一体的 Flutter 图书馆应用。
 - 🎵 **[BiliPod](https://bilipod.com)** — 完全使用 Codex 构建，面向 B 站视频音乐化收听体验的跨平台实验产品。
-- 🧰 **[CityU Toolbox](https://cityu-toolbox.wangzehan.com)** — 持续更新的香港城市大学学生实用工具箱。
-- 🚘 **[VW Clock](https://github.com/WZehan/vw-clock)** — 复刻大众车机中三款数字时钟的项目。
+- 🧭 **[CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)** — 通过交互式全景、地点搜索和路线规划探索香港城市大学校园。
+- 🎛️ **[Sound Visualizer](https://github.com/WZehan/Sound-Visualizer)** — 面向安卓车机的音频可视化软件，兼容 Android 5.1。
+- 🛂 **[过关迹 CrossLog](https://crosslog.wangzehan.com)** — 记录通关、路费与日常见闻的跨境通勤手账。[App Store 下载](https://apps.apple.com/cn/app/id6815656554)。
 
 ## 目前项目
 
@@ -24,6 +25,7 @@
 
 ### CityU 学生工具
 
+- 🧭 **[CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)** — 香港城市大学全景导航，支持交互式全景浏览、中英文地点搜索和路线规划。
 - 🧰 **[CityU Toolbox](https://cityu-toolbox.wangzehan.com)** — 面向香港城市大学学生的实用工具箱。
 - 🗓️ **[AIFS Schedule](https://aifs-schedule.wangzehan.com)** — 为 CityU AIFS 专业按 Track 整理的交互式课程表。
 
@@ -35,6 +37,10 @@
 ### 3D 与 Web 实验
 
 - ✨ **[3DGS Gallery](https://3dgs-gallery.wangzehan.com)** — 汇集个人 3D 高斯泼溅场景的在线画廊。PLY 文件由 Apple 开源的 SHARP 模型生成，并通过 SuperSplat 在网页端交互展示。
+
+### 其他产品
+
+- 🛂 **[过关迹 CrossLog](https://crosslog.wangzehan.com)** — 为港深、澳珠跨境通勤设计的手账，记录通关、交通支出和日常手记，分别统计境外自然日与过夜数。[产品宣传页](https://crosslog.wangzehan.com) · [App Store 下载](https://apps.apple.com/cn/app/id6815656554)。
 
 ### 早期作品
 
