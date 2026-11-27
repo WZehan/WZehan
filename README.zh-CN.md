@@ -10,11 +10,11 @@
 
 ## 从这里开始
 
-- 📚 **[WIT 图书馆](https://wit-library.wangzehan.cn)** — 集座位预约、图书检索、VR 游馆和 AI 问答于一体的 Flutter 图书馆应用。
-- 🎵 **[BiliPod](https://bilipod.com)** — 完全使用 Codex 构建，面向 B 站视频音乐化收听体验的跨平台实验产品。
 - 🧭 **[CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)** — 通过交互式全景、地点搜索和路线规划探索香港城市大学校园。
+- 🛂 **[过关迹 CrossLog](https://crosslog.wangzehan.com)** — 记录通关、路费与日常见闻的跨境通勤手账。
+- 🎵 **[BiliPod](https://bilipod.com)** — 完全使用 Codex 构建，面向 B 站视频音乐化收听体验的跨平台实验产品。
 - 🎛️ **[Sound Visualizer](https://github.com/WZehan/Sound-Visualizer)** — 面向安卓车机的音频可视化软件，兼容 Android 5.1。
-- 🛂 **[过关迹 CrossLog](https://crosslog.wangzehan.com)** — 记录通关、路费与日常见闻的跨境通勤手账。[App Store 下载](https://apps.apple.com/cn/app/id6815656554)。
+- 📚 **[WIT 图书馆](https://wit-library.wangzehan.cn)** — 集座位预约、图书检索、VR 游馆和 AI 问答于一体的 Flutter 图书馆应用。
 
 ## 目前项目
 
@@ -22,6 +22,7 @@
 
 - 📚 **[WIT 图书馆](https://wit-library.wangzehan.cn)** — 我的 2025 届本科毕业设计项目，由 GitHub Copilot 和 ChatGPT 协助构建。Flutter 客户端将多项图书馆服务整合到统一的跨平台体验中，可通过产品页底部的 App Store 链接下载。
 - 🎵 **[BiliPod](https://bilipod.com)** — 2026 年 6 至 7 月完全使用 Codex Vibe Coding 构建。客户端采用 Flutter，Supabase 负责用户验证和数据管理，Resend 提供邮箱验证。由于项目可能存在版权风险，目前仅提供有限的测试分发。
+- 🛂 **[过关迹 CrossLog](https://crosslog.wangzehan.com)** — 为港深、澳珠跨境通勤设计的手账，记录通关、交通支出和日常手记，分别统计境外自然日与过夜数。
 
 ### CityU 学生工具
 
@@ -37,10 +38,6 @@
 ### 3D 与 Web 实验
 
 - ✨ **[3DGS Gallery](https://3dgs-gallery.wangzehan.com)** — 汇集个人 3D 高斯泼溅场景的在线画廊。PLY 文件由 Apple 开源的 SHARP 模型生成，并通过 SuperSplat 在网页端交互展示。
-
-### 其他产品
-
-- 🛂 **[过关迹 CrossLog](https://crosslog.wangzehan.com)** — 为港深、澳珠跨境通勤设计的手账，记录通关、交通支出和日常手记，分别统计境外自然日与过夜数。[产品宣传页](https://crosslog.wangzehan.com) · [App Store 下载](https://apps.apple.com/cn/app/id6815656554)。
 
 ### 早期作品
 

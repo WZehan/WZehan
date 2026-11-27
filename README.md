@@ -10,11 +10,11 @@ I build mobile apps, practical student tools, and experimental products, using A
 
 ## Start Here
 
-- 📚 **[WIT Library](https://wit-library.wangzehan.cn)** — A Flutter library companion for seat reservations, catalog search, a VR tour, and AI-powered Q&A.
-- 🎵 **[BiliPod](https://bilipod.com)** — A Codex-built, cross-platform experiment for enjoying Bilibili videos as a music-focused listening experience.
 - 🧭 **[CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)** — Explore the CityU campus through interactive panoramas, place search, and route planning.
+- 🛂 **[CrossLog](https://crosslog.wangzehan.com)** — A cross-border commute journal for crossings, travel expenses, and everyday memories.
+- 🎵 **[BiliPod](https://bilipod.com)** — A Codex-built, cross-platform experiment for enjoying Bilibili videos as a music-focused listening experience.
 - 🎛️ **[Sound Visualizer](https://github.com/WZehan/Sound-Visualizer)** — An audio visualizer for Android car head units, with support for Android 5.1.
-- 🛂 **[CrossLog](https://crosslog.wangzehan.com)** — A cross-border commute journal for crossings, travel expenses, and everyday memories. [Download on the App Store](https://apps.apple.com/cn/app/id6815656554).
+- 📚 **[WIT Library](https://wit-library.wangzehan.cn)** — A Flutter library companion for seat reservations, catalog search, a VR tour, and AI-powered Q&A.
 
 ## Current Projects
 
@@ -22,6 +22,7 @@ I build mobile apps, practical student tools, and experimental products, using A
 
 - 📚 **[WIT Library](https://wit-library.wangzehan.cn)** — My 2025 undergraduate capstone project, built with help from GitHub Copilot and ChatGPT. The Flutter app brings together library services in one cross-platform experience and is available through the App Store link on its product page.
 - 🎵 **[BiliPod](https://bilipod.com)** — Built entirely with Codex during June–July 2026 as a vibe-coding experiment. It uses Flutter on the client, Supabase for authentication and data, and Resend for email verification. Distribution remains limited to beta testing because of potential copyright concerns.
+- 🛂 **[CrossLog](https://crosslog.wangzehan.com)** — A cross-border commute journal for Hong Kong–Shenzhen and Macau–Zhuhai travel. Record border crossings, transport expenses, and daily notes, and review days abroad and overnight stays.
 
 ### CityU Student Tools
 
@@ -37,10 +38,6 @@ I build mobile apps, practical student tools, and experimental products, using A
 ### 3D & Web Experiments
 
 - ✨ **[3DGS Gallery](https://3dgs-gallery.wangzehan.com)** — A browser-based gallery for my uploaded 3D Gaussian Splatting scenes. The PLY assets are generated with Apple's open-source SHARP model and presented online with SuperSplat.
-
-### Other Products
-
-- 🛂 **[CrossLog](https://crosslog.wangzehan.com)** — A cross-border commute journal for Hong Kong–Shenzhen and Macau–Zhuhai travel. Record border crossings, transport expenses, and daily notes, and review days abroad and overnight stays. [Product page](https://crosslog.wangzehan.com) · [Download on the App Store](https://apps.apple.com/cn/app/id6815656554).
 
 ### Earlier Work
 
